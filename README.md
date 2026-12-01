@@ -4,7 +4,6 @@
 
 A multimodal stress detection framework developed as a senior thesis project. ISED combines physiological signals and emotion-related text to classify stress as **Low, Medium, or High**, and serves the trained models through an interactive Streamlit app.
 
-![ISED app](screenshots/app.png)
 
 ---
 
